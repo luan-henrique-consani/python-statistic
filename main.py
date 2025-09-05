@@ -33,8 +33,8 @@ def descubraModa(lista):
 def descubraDesvioPadrao(lista):
     listaOrganizada = sorted(lista)
     for i in range(len(lista)):
-        numero = [pow(listaOrganizada[i] - media, 2)]
-        if(numero[i] < 0):
+        numero[] = pow(listaOrganizada[i] - media, 2)
+        if(numero < 0):
             numero = numero * -1
     
     rsSoma = sum(numero)
